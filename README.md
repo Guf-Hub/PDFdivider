@@ -10,16 +10,16 @@ A simple script to split PDF files into separate sheets.<br/>
 
 ## Usage
 
-- Download the **.exe** file and run it, clicking on it will close the terminal window;<br/>
+- Download **PDFdivider.exe** from [Releases](https://github.com/Guf-Hub/PDFdivider/releases/latest) and run it, clicking on it will close the terminal window;<br/>
 - Place PDF files in **"download"** folder;<br/>
-- Re-download the **.exe** file;<br/>
+- Run the **.exe** file again;<br/>
 - Grab the split files from the **"divide_pages"** folder.<br/>
 
 > On first run, a **"download"** folder will be created in the same directory as the **.exe** file.<br/>
 > It is possible that the antivirus will block the launch of the **.exe** file, due to the compiler. Grant permissions.
 
 ## Использование
-- Скачайте **.exe** файл и запустите его, нажмите любую клавишу, окно терминала закроется;<br/>
+- Скачайте **PDFdivider.exe** из [Releases](https://github.com/Guf-Hub/PDFdivider/releases/latest) и запустите его, нажмите любую клавишу, окно терминала закроется;<br/>
 - Сложите файлы PDF в папку **"download"**;<br/>
 - Повторно запустите **.exe** файл;<br/>
 - Заберите разделённые файлы из папки **"divide_pages"**.
